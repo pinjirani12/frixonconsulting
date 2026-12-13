@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://frixonconsulting.in/sitemap.xml
